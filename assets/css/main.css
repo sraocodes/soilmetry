@@ -63,6 +63,11 @@ figcaption{font-size:.82rem;line-height:1.5;color:var(--soft);padding-top:.6rem}
 .ctl input{flex:1;min-width:120px;height:32px;accent-color:var(--water)}
 .ctl output{font-weight:700;display:inline-block;min-width:3.2em}
 .ctl button{font:inherit;color:var(--ink);background:#fff;border:1px solid #8a8a8a;border-radius:4px;padding:.45rem .9rem;cursor:pointer}
+.calc{border-top:3px solid var(--ink);border-bottom:1px solid var(--line);padding:1rem 0;font:500 .92rem/1.5 Inter,system-ui,sans-serif}
+.calc label{display:grid;grid-template-columns:1fr 3.2em;gap:0 .8rem;margin:.5rem 0}
+.calc input{grid-column:1;width:100%;height:32px;margin:0;accent-color:var(--water)}
+.calc output{font-weight:700;align-self:center;text-align:right}
+.calc p{margin:.6rem 0;font-size:1.05rem}
 .flow{stroke-linecap:round;fill:none}
 .on .flow{animation:flow 1.4s linear infinite}
 @keyframes flow{to{stroke-dashoffset:-44}}

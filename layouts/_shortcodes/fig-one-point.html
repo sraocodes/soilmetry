@@ -1,0 +1,11 @@
+<figure class="fig calc" id="onepoint">
+<h3>Try a one-point calibration</h3>
+<label>Sensor reading when the sample is taken <input type="range" min="0" max="40" value="14"> <output>14%</output></label>
+<label>Water content of the soil sample <input type="range" min="0" max="40" value="20"> <output>20%</output></label>
+<p>Correction: <b>+6 percentage points</b></p>
+<label>Sensor reading a few days later <input type="range" min="0" max="40" value="22"> <output>22%</output></label>
+<p aria-live="polite">Corrected estimate: <b>28%</b> <span></span></p>
+<div class="ctl"><button type="button">Reset</button></div>
+<figcaption>Illustrative numbers, not data. A constant correction removes a constant error. It cannot restore lost sensitivity or repair a calibration curve of the wrong shape.</figcaption>
+<script>(()=>{const f=document.getElementById('onepoint'),i=[...f.querySelectorAll('input')],o=f.querySelectorAll('output'),b=f.querySelectorAll('b'),n=f.querySelector('span'),go=()=>{const v=i.map(x=>+x.value),c=v[1]-v[0],r=v[2]+c;v.forEach((x,k)=>o[k].textContent=x+'%');b[0].textContent=(c>0?'+':c<0?'−':'')+Math.abs(c)+' percentage point'+(Math.abs(c)==1?'':'s');b[1].textContent=(r<0?'−':'')+Math.abs(r)+'%';n.textContent=r<0||r>50?'(not physically realistic for most soils)':''};i.forEach(x=>x.addEventListener('input',go));f.querySelector('button').addEventListener('click',()=>{i.forEach(x=>x.value=x.defaultValue);go()});go()})()</script>
+</figure>
