@@ -34,7 +34,7 @@ After 360 days, the lower layer of the waterlogged soil contained about 13 times
 
 {{< fig-arsenic-water >}}
 
-Release increased with depth, where oxygen is scarcest. It also increased with time. The authors suggest that ferrihydrite should not be relied upon to hold arsenic in this type of soil if it stays flooded for more than about 180 days. They recommend its use where fields are dry for part of the year.
+Release increased with depth, where oxygen is scarcest, and was still increasing at the end of the experiment. The authors recommend using ferrihydrite in fields that are dry for all or part of the year, and draining fields from time to time during the rainy season.
 
 ## What this means for rice
 

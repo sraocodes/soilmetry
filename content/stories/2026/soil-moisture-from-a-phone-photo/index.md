@@ -42,7 +42,7 @@ Some of these difficulties can be reduced. A white or grey card placed in the pi
 
 Even then, a camera sees only the surface, which dries first. The soil may be pale on top and moist where the roots are.
 
-A phone will probably not replace a sensor or a drying oven. It could be useful for a narrower task, such as checking whether the surface of a familiar field is wetter or drier than last week. When reading that a new application measures something with 96 per cent accuracy, it is sensible to find out whether it was tested on conditions it had never seen.
+A phone will probably not replace a sensor or a drying oven. It could be useful for a narrower task, such as checking whether the surface of a familiar field is wetter or drier than last week. When a new application claims to be very accurate, it is sensible to find out whether it was tested on conditions it had never seen.
 
 ## Read the original
 
