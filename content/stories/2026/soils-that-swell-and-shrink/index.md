@@ -3,7 +3,7 @@ title: "How changes in soil moisture can crack a building"
 description: "Some clays swell when they take up water and shrink when they lose it. Tests on Romanian soils show that clay content alone is a poor guide to how strongly they will do so."
 date: 2026-12-27T00:22:00+05:30
 draft: false
-kicker: "Soil and buildings"
+subjects: ["ground-and-buildings"]
 tags: ["Soil moisture","Clay","Foundations","Engineering"]
 cover: "soils-that-swell-and-shrink.svg"
 share: "soils-that-swell-and-shrink.png"

@@ -3,7 +3,7 @@ title: "The ground under your feet is faintly radioactive"
 description: "Natural radiation from soil and neutrons produced by cosmic rays offer two unusual ways of measuring how much water a field contains."
 date: 2026-12-26T09:00:00+05:30
 draft: false
-kicker: "Measuring soil water"
+subjects: ["measuring-soil-water"]
 tags: ["Soil moisture", "Cosmic-ray neutrons", "Gamma rays", "Irrigation"]
 cover: "radioactive-soil.svg"
 share: "radioactive-soil.png"

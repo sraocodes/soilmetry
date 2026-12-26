@@ -1,0 +1,7 @@
+{{- /* dict current: the subject page being shown, if any */ -}}
+<nav class="subnav" aria-label="Subjects">
+{{- $cur := .current -}}
+{{- with site.GetPage "/subjects" -}}{{- range .Pages.ByWeight }}
+<a href="{{ .RelPermalink }}"{{ if eq $cur .RelPermalink }} aria-current="page"{{ end }}>{{ .Title }} <span>{{ len .RegularPages }}</span></a>
+{{- end -}}{{- end }}
+</nav>

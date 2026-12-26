@@ -1,5 +1,5 @@
 ---
 title: "Stories"
-description: "Every SOILMETRY story, newest first."
+description: "SOILMETRY stories about soil and water, arranged by subject."
 ---
-Newest first.
+Choose a subject, or read the newest story in each.

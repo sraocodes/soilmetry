@@ -3,7 +3,7 @@ title: "How earlier rain prepares a slope for a landslide"
 description: "A hillside may survive a heavy shower and fail after a lighter one. Records from a road in Nepal show why the water already in the soil matters."
 date: 2026-12-27T00:22:00+05:30
 draft: false
-kicker: "Soil and hazards"
+subjects: ["ground-and-buildings"]
 tags: ["Landslides","Soil moisture","Rainfall","Himalaya"]
 cover: "earlier-rain-and-landslides.svg"
 share: "earlier-rain-and-landslides.png"

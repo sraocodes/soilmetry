@@ -3,7 +3,7 @@ title: "How long rain takes to reach groundwater"
 description: "Beneath one site in northern China, water entering the soil needs roughly 75 years to reach the water table. Traces of nuclear tests helped to measure its speed."
 date: 2026-12-27T00:19:00+05:30
 draft: false
-kicker: "Groundwater"
+subjects: ["how-soil-works"]
 tags: ["Groundwater","Soil moisture","Isotopes","Recharge"]
 cover: "rain-to-groundwater-75-years.svg"
 share: "rain-to-groundwater-75-years.png"

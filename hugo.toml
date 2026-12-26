@@ -30,6 +30,7 @@ capitalizeListTitles = false
     data = "/data/:slugorcontentbasename/"
 
 [taxonomies]
+  subject = "subjects"
   tag = "tags"
 
 [outputs]

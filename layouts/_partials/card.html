@@ -1,6 +1,6 @@
 <a class="card" href="{{ .RelPermalink }}">
   {{ if .Params.cover }}<div class="pic">{{ partial "cover.html" (dict "page" . "sizes" "(max-width:700px) 100vw, 340px") }}</div>{{ end }}
-  {{ with .Params.kicker }}<p class="kicker">{{ . }}</p>{{ end }}
+  {{ with partial "subject.html" . }}<p class="kicker">{{ .Title }}</p>{{ end }}
   <h3>{{ .Title }}</h3>
   <p>{{ .Description }}</p>
   <time datetime="{{ .Date.Format "2006-01-02T15:04:05-07:00" }}">{{ .Date.Format "2 January 2006" }}</time>

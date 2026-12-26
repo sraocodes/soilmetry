@@ -3,7 +3,7 @@ title: "Why satellites find it hard to see soil beneath a forest"
 description: "Leaves and branches also contain water, and they send out their own microwave signal. Researchers tested how far machine learning can separate the soil from the trees."
 date: 2026-12-27T00:26:00+05:30
 draft: false
-kicker: "Satellites"
+subjects: ["seen-from-space"]
 tags: ["Forests","Satellites","Soil moisture","Machine learning"]
 cover: "satellites-and-forest-soil.svg"
 share: "satellites-and-forest-soil.png"

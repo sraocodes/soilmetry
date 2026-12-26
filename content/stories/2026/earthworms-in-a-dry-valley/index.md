@@ -3,8 +3,7 @@ title: "How earthworms came to live in a dry valley"
 description: "Irrigation turned part of semi-arid Patagonia into farmland. Every earthworm species identified there had come from somewhere else."
 date: 2026-12-27T00:35:00+05:30
 draft: false
-kicker: "Life, food and health"
-subjects: ["life"]
+subjects: ["life-food-and-health"]
 tags: ["Earthworms","Irrigation","Soil life","Farming"]
 cover: "earthworms-in-a-dry-valley.svg"
 share: "earthworms-in-a-dry-valley.png"

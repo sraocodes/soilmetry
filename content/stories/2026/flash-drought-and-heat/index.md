@@ -3,7 +3,7 @@ title: "How a drought can develop within days"
 description: "In a flash drought, soil dries rapidly and can help to heat the air. Plants may still look green when the damage begins."
 date: 2026-12-27T00:30:00+05:30
 draft: false
-kicker: "Climate"
+subjects: ["weather-and-climate"]
 tags: ["Drought","Heatwaves","Climate change","Soil moisture"]
 cover: "flash-drought-and-heat.svg"
 share: "flash-drought-and-heat.png"

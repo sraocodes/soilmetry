@@ -3,7 +3,7 @@ title: "What happens when electric current flows through soil"
 description: "Some power lines can use the Earth as a return path. The current warms the soil and dries it, and dry soil then warms even faster."
 date: 2026-12-27T00:21:00+05:30
 draft: false
-kicker: "Soil and electricity"
+subjects: ["ground-and-buildings"]
 tags: ["Soil moisture","Electricity","Soil temperature","Engineering"]
 cover: "electric-current-dries-soil.svg"
 share: "electric-current-dries-soil.png"

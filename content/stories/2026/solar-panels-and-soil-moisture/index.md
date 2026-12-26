@@ -3,8 +3,7 @@ title: "What solar panels do to the soil beneath them"
 description: "In a German apple orchard, solar panels stand above the trees. Sensors showed that the soil under them stayed wetter than the soil in the open."
 date: 2026-12-27T00:37:00+05:30
 draft: false
-kicker: "Life, food and health"
-subjects: ["life"]
+subjects: ["life-food-and-health"]
 tags: ["Solar energy","Agrivoltaics","Soil moisture","Evaporation"]
 cover: "solar-panels-and-soil-moisture.svg"
 share: "solar-panels-and-soil-moisture.png"

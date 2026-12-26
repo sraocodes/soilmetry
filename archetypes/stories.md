@@ -3,7 +3,8 @@ title: "{{ replace (cond (eq .File.ContentBaseName "index") (path.Base .File.Dir
 description: "One or two sentences that make a stranger want to read on."
 date: {{ .Date }}
 draft: true
-kicker: "Short label above the headline"
+# Choose exactly one: measuring-soil-water, seen-from-space, weather-and-climate, how-soil-works, ground-and-buildings, life-food-and-health
+subjects: ["measuring-soil-water"]
 tags: ["Soil moisture"]
 # A picture in this story's own folder. For example cover: "field.jpg"
 cover: ""

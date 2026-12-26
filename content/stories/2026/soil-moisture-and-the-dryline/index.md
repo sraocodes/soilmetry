@@ -3,7 +3,7 @@ title: "How soil moisture affects the air where storms begin"
 description: "Dry ground sends more of the Sun’s energy into heating the air. In a simulation of Texas, this deepened the lower atmosphere and thinned out the moisture that storms need."
 date: 2026-12-27T00:20:00+05:30
 draft: false
-kicker: "Soil and weather"
+subjects: ["weather-and-climate"]
 tags: ["Soil moisture","Weather","Land and atmosphere","Modelling"]
 cover: "soil-moisture-and-the-dryline.svg"
 share: "soil-moisture-and-the-dryline.png"

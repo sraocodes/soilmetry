@@ -3,7 +3,7 @@ title: "Can a phone photograph measure soil moisture?"
 description: "Wet soil is darker than dry soil, so a camera should be able to tell them apart. A study in Sydney shows both the promise and the main weakness of the idea."
 date: 2026-12-27T00:29:00+05:30
 draft: false
-kicker: "Measuring soil water"
+subjects: ["measuring-soil-water"]
 tags: ["Smartphones","Soil moisture","Machine learning","Soil colour"]
 cover: "soil-moisture-from-a-phone-photo.svg"
 share: "soil-moisture-from-a-phone-photo.png"

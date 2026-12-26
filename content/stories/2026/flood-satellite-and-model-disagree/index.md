@@ -3,7 +3,7 @@ title: "What a flood map can learn from its own errors"
 description: "During the 2021 floods in Australia, satellite measurements and a computer model disagreed over about a third of the area studied. The pattern of disagreement was informative."
 date: 2026-12-27T00:25:00+05:30
 draft: false
-kicker: "Satellites"
+subjects: ["seen-from-space"]
 tags: ["Floods","Satellites","Soil moisture","Modelling"]
 cover: "flood-satellite-and-model-disagree.svg"
 share: "flood-satellite-and-model-disagree.png"

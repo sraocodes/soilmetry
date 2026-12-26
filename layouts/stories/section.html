@@ -1,0 +1,23 @@
+{{ define "main" }}
+{{- range .RegularPages -}}
+  {{- $n := len (.GetTerms "subjects") -}}
+  {{- if ne $n 1 }}{{ errorf "%s needs exactly one subject, but has %d" .File.Path $n }}{{ end -}}
+{{- end -}}
+<div class="wrap"><header class="listhead"><h1>{{ .Title }}</h1>{{ .Content }}</header>
+{{ partial "subject-nav.html" (dict "current" "") }}
+{{ with site.GetPage "/subjects" }}{{ range $s := .Pages.ByWeight }}
+{{- if not $s.File }}{{ errorf "Unknown subject %q. Add a page for it in content/subjects or correct the spelling." $s.Title }}{{ end -}}
+{{ $all := $s.RegularPages.ByDate.Reverse }}
+{{ with $all }}
+<section class="shelf">
+  <header><h2><a href="{{ $s.RelPermalink }}">{{ $s.Title }}</a></h2><p>{{ $s.Description }}</p></header>
+  <div>
+    {{ partial "card.html" (index . 0) }}
+    <ul>{{ range first 4 (after 1 .) }}<li><a href="{{ .RelPermalink }}"><h3>{{ .Title }}</h3><p>{{ .Description }}</p></a></li>{{ end }}
+    {{ if gt (len .) 5 }}<li class="all"><a href="{{ $s.RelPermalink }}">All {{ len . }} stories on this subject</a></li>{{ end }}</ul>
+  </div>
+</section>
+{{ end }}{{ end }}{{ end }}
+<p class="all"><a href="{{ "archive/" | relURL }}">Every story, by date</a></p>
+</div>
+{{ end }}

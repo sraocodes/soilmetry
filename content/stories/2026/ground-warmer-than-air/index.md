@@ -3,8 +3,7 @@ title: "Why the ground is often warmer than the air"
 description: "A weather report gives the temperature of the air two metres up. The ground below can be much hotter, and soil moisture helps to decide by how much."
 date: 2026-12-27T00:38:00+05:30
 draft: false
-kicker: "Weather and climate"
-subjects: ["climate"]
+subjects: ["weather-and-climate"]
 tags: ["Soil temperature","Weather","Climate change","Evaporation"]
 cover: "ground-warmer-than-air.svg"
 share: "ground-warmer-than-air.png"

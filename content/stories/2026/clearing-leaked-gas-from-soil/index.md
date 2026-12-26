@@ -3,7 +3,7 @@ title: "How leaked gas is cleared from the soil"
 description: "When a gas pipe leaks underground, methane can remain between the soil grains after the repair. Field tests show how suction removes it, and why the last part is slow."
 date: 2026-12-27T00:23:00+05:30
 draft: false
-kicker: "Soil and safety"
+subjects: ["ground-and-buildings"]
 tags: ["Methane","Soil air","Soil moisture","Engineering"]
 cover: "clearing-leaked-gas-from-soil.svg"
 share: "clearing-leaked-gas-from-soil.png"

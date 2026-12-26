@@ -3,7 +3,7 @@ title: "How satellites can estimate irrigation"
 description: "If soil becomes wetter and it has not rained, someone has probably watered it. Turning that simple idea into a reliable figure is harder than it sounds."
 date: 2026-12-27T00:28:00+05:30
 draft: false
-kicker: "Satellites"
+subjects: ["seen-from-space"]
 tags: ["Irrigation","Satellites","Water management","Soil moisture"]
 cover: "measuring-irrigation-from-space.svg"
 share: "measuring-irrigation-from-space.png"

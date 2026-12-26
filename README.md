@@ -16,7 +16,7 @@ This makes a folder with a ready-made file in it. Then:
 4. When you are happy, change `draft: true` to `draft: false`.
 5. Publish: `git add . && git commit -m "New story" && git push`
 
-The front page, list, topics and RSS feed update themselves. The year folder only keeps files tidy; it is not part of the web address.
+Each story needs exactly one subject. The subjects are the folders in `content/subjects`, and the build stops with a message if a story has none or an unknown one. The front page, Stories page, subject pages, Archive and RSS feed update themselves. The year folder only keeps files tidy; it is not part of the web address.
 A story with a date in the future stays hidden until the site is built after that date.
 
 ## Add a dataset

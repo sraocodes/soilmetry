@@ -1,7 +1,7 @@
 {{ define "main" }}
 <article class="story">
 <header>
-  {{ with .Params.kicker }}<p class="kicker">{{ . }}</p>{{ end }}
+  {{ $subject := partial "subject.html" . }}{{ with $subject }}<p class="kicker"><a href="{{ .RelPermalink }}">{{ .Title }}</a></p>{{ end }}
   <h1>{{ .Title }}</h1>
   <p class="deck">{{ .Description }}</p>
   <p class="byline">By <a href="{{ site.Params.founder_url }}">{{ .Params.author | default site.Params.founder }}</a><br><time datetime="{{ .Date.Format "2006-01-02T15:04:05-07:00" }}">{{ .Date.Format "2 January 2006, 3:04 pm" }} IST</time> · {{ .ReadingTime }} min read</p>
@@ -14,8 +14,9 @@
 {{ with .GetTerms "tags" }}<p class="tags">{{ range . }}<a href="{{ .RelPermalink }}">{{ .Title }}</a>{{ end }}</p>{{ end }}
 </div>
 </article>
-{{ $here := .RelPermalink }}
-{{ with first 3 (where (partialCached "latest.html" . "latest") "RelPermalink" "ne" $here) }}
+{{ $here := .RelPermalink }}{{ $next := partialCached "latest.html" . "latest" }}
+{{ with $subject }}{{ $next = union .RegularPages.ByDate.Reverse $next }}{{ end }}
+{{ with first 3 (where $next "RelPermalink" "ne" $here) }}
 <div class="wrap"><section><h2 class="rule">Read next</h2><div class="grid">{{ range . }}{{ partial "card.html" . }}{{ end }}</div></section></div>
 {{ end }}
 {{ end }}

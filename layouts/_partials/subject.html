@@ -1,0 +1,3 @@
+{{- /* The story's one subject page, or nothing. */ -}}
+{{- $s := false -}}{{- with .GetTerms "subjects" -}}{{- $s = (index . 0).Page -}}{{- end -}}
+{{- return $s -}}

@@ -3,7 +3,7 @@ title: "Why some dry soils repel water"
 description: "Very dry soil can refuse the rain it needs. Substances made by bacteria, some from undersea hot vents, are being tested as a way to help water in."
 date: 2026-12-27T00:23:00+05:30
 draft: false
-kicker: "Soil physics"
+subjects: ["how-soil-works"]
 tags: ["Water repellency","Soil moisture","Microbes","Drought"]
 cover: "soil-that-repels-water.svg"
 share: "soil-that-repels-water.png"

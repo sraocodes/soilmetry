@@ -1,0 +1,13 @@
+{{ define "main" }}
+{{ $all := (site.GetPage "/stories").RegularPages.ByDate.Reverse }}
+<div class="wrap"><header class="listhead"><h1>{{ .Title }}</h1>{{ .Content }}</header>
+<p class="find" hidden><label for="find">Search titles and subjects</label><input id="find" type="search" autocomplete="off"><span role="status"></span></p>
+{{ range $all.GroupByDate "January 2006" }}
+<section class="month"><h2>{{ .Key }}</h2><ul>
+{{ range .Pages }}{{ $s := partial "subject.html" . }}<li data-words="{{ lower (printf "%s %s %s" .Title (cond (ne $s false) $s.Title "") (delimit (.Params.tags | default slice) " ")) }}"><time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "2 Jan" }}</time><a href="{{ .RelPermalink }}">{{ .Title }}</a>{{ with $s }}<span>{{ .Title }}</span>{{ end }}</li>
+{{ end }}</ul></section>
+{{ end }}
+<p class="all"><a href="{{ "tags/" | relURL }}">Browse by keyword</a></p>
+</div>
+{{ with resources.Get "js/archive.js" | minify | fingerprint }}<script src="{{ .RelPermalink }}" integrity="{{ .Data.Integrity }}" defer></script>{{ end }}
+{{ end }}

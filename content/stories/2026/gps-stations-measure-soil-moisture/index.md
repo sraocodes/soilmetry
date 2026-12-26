@@ -3,7 +3,7 @@ title: "How GPS stations measure soil moisture"
 description: "Built to monitor the movement of the Earth's tectonic plates, GPS stations can also detect changes in soil water using reflected satellite signals."
 date: 2026-12-27T00:10:00+05:30
 draft: false
-kicker: "Measuring soil water"
+subjects: ["measuring-soil-water"]
 tags: ["Soil moisture", "GPS", "Remote sensing", "NavIC"]
 cover: "gps-reflection.svg"
 share: "gps-reflection.png"

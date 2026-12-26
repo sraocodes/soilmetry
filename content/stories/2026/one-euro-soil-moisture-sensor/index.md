@@ -3,7 +3,7 @@ title: "What a one-euro soil moisture sensor measures"
 description: "Very cheap sensors can follow changes in soil water quite well. Getting the actual amount right depends on a calibration made in the field, and on the kind of soil."
 date: 2026-12-26T23:30:00+05:30
 draft: false
-kicker: "Measuring soil water"
+subjects: ["measuring-soil-water"]
 tags: ["Soil moisture", "Low-cost sensors", "Calibration", "Irrigation"]
 cover: "capacitive-sensor.svg"
 share: "capacitive-sensor.png"

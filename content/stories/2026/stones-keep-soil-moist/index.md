@@ -3,7 +3,7 @@ title: "Stones that keep the soil moist"
 description: "An old Hawaiian way of growing sweet potatoes held almost as much water in the soil as weekly irrigation."
 date: 2026-12-27T00:00:00+05:30
 draft: false
-kicker: "Farming with little rain"
+subjects: ["life-food-and-health"]
 tags: ["Soil moisture", "Mulch", "Food security", "Traditional farming"]
 cover: "stone-mulch.svg"
 share: "stone-mulch.png"

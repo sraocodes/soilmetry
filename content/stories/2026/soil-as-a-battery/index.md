@@ -3,7 +3,7 @@ title: "How moist soil can act as part of a battery"
 description: "Two different metals placed in damp soil produce a small voltage. Engineers in Estonia have used this to measure soil moisture and hardness in a single push."
 date: 2026-12-27T00:27:00+05:30
 draft: false
-kicker: "Measuring soil water"
+subjects: ["measuring-soil-water"]
 tags: ["Soil moisture","Sensors","Electricity","Soil compaction"]
 cover: "soil-as-a-battery.svg"
 share: "soil-as-a-battery.png"

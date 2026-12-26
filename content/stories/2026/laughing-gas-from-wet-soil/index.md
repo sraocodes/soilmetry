@@ -3,7 +3,7 @@ title: "Why soil releases laughing gas after rain"
 description: "When dry soil is wetted, microbes become active and release nitrous oxide, a strong greenhouse gas. Some microbes also remove it before it escapes."
 date: 2026-12-27T00:24:00+05:30
 draft: false
-kicker: "Soil and climate"
+subjects: ["weather-and-climate"]
 tags: ["Nitrous oxide","Climate change","Microbes","Soil moisture"]
 cover: "laughing-gas-from-wet-soil.svg"
 share: "laughing-gas-from-wet-soil.png"

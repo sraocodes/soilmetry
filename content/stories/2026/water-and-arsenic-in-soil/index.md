@@ -3,7 +3,7 @@ title: "How waterlogging releases arsenic from soil"
 description: "Iron minerals can hold arsenic tightly while soil contains air. An experiment lasting almost a year shows what changes when the soil stays flooded."
 date: 2026-12-27T00:26:00+05:30
 draft: false
-kicker: "Soil and health"
+subjects: ["life-food-and-health"]
 tags: ["Arsenic","Soil chemistry","Rice","Soil moisture"]
 cover: "water-and-arsenic-in-soil.svg"
 share: "water-and-arsenic-in-soil.png"

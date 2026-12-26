@@ -5,7 +5,7 @@
 <a class="lead" href="{{ .RelPermalink }}">
   <div class="pic">{{ partial "cover.html" (dict "page" . "sizes" "(max-width:860px) 100vw, 740px" "eager" true) }}</div>
   <div>
-    {{ with .Params.kicker }}<p class="kicker">{{ . }}</p>{{ end }}
+    {{ with partial "subject.html" . }}<p class="kicker">{{ .Title }}</p>{{ end }}
     <h2>{{ .Title }}</h2>
     <p>{{ .Description }}</p>
     <time datetime="{{ .Date.Format "2006-01-02T15:04:05-07:00" }}">{{ .Date.Format "2 January 2006" }} · {{ .ReadingTime }} min read</time>
@@ -13,10 +13,11 @@
 </a>
 {{ end }}
 {{ with after 1 $latest }}
-<section><h2 class="rule">More stories</h2>
+<section><h2 class="rule">Latest stories</h2>
 <div class="grid">{{ range . }}{{ partial "card.html" . }}{{ end }}</div>
 <p class="all"><a href="{{ "stories/" | relURL }}">All stories</a></p></section>
 {{ end }}
+<section><h2 class="rule">Subjects</h2>{{ partial "subject-nav.html" (dict "current" "") }}</section>
 <div class="duo">
   <section><h2 class="rule">What this is</h2>{{ .Content }}<p><a href="{{ "about/" | relURL }}">About SOILMETRY</a></p>
   <p>Would you like to publish your own blog here? Email it to <a href="mailto:{{ site.Params.email }}">{{ site.Params.email }}</a>.</p></section>

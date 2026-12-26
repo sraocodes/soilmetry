@@ -3,8 +3,7 @@ title: "Why damp soil carries heat better than dry soil"
 description: "Water forms small bridges between grains, and vapour carries heat across the pores. This matters for power cables, heat pumps and seeds."
 date: 2026-12-27T00:34:00+05:30
 draft: false
-kicker: "How soil works"
-subjects: ["physics"]
+subjects: ["how-soil-works"]
 tags: ["Soil temperature","Soil physics","Heat pumps","Soil moisture"]
 cover: "how-heat-moves-through-soil.svg"
 share: "how-heat-moves-through-soil.png"

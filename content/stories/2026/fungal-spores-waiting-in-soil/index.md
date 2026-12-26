@@ -3,8 +3,7 @@ title: "How a fungus waits in the soil"
 description: "Soil prevents most fungal spores from growing. An experiment shows how one useful fungus survives, and why moisture matters to it."
 date: 2026-12-27T00:36:00+05:30
 draft: false
-kicker: "Life, food and health"
-subjects: ["life"]
+subjects: ["life-food-and-health"]
 tags: ["Fungi","Soil life","Biological control","Soil moisture"]
 cover: "fungal-spores-waiting-in-soil.svg"
 share: "fungal-spores-waiting-in-soil.png"
