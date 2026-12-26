@@ -15,6 +15,6 @@ SOILMETRY was founded by [Sathyanarayan Rao](https://www.drsrao.com/), a computa
 
 We check numbers against the original paper and link to it. The drawings and animations are our own unless a credit says otherwise. When a picture is a sketch of an idea and not a measurement, we say so. If you find a mistake, please tell us and we will correct it.
 
-## Get in touch
+## Join us
 
-Do you have a field, a dataset, a job to share or a question about soil? Write to [Sathyanarayan on LinkedIn](https://www.linkedin.com/in/sathyanarayanrao1/).
+Do you have a field, a dataset, a job to share or a question about soil? Bring it to the [SOILMETRY group on LinkedIn](https://www.linkedin.com/groups/40992454/). We are also on [YouTube](https://www.youtube.com/@Soilmetry).

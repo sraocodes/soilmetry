@@ -73,7 +73,7 @@ sub{line-height:0;font-size:.7em}
 .body .talk{font-size:.95rem;font-weight:600;margin-top:1.4rem}
 .btn{display:inline-block;background:var(--water);color:#fff;text-decoration:none;font-size:.95rem;font-weight:600;padding:.65rem 1.2rem;border-radius:4px}
 .foot{max-width:1140px;margin:4.5rem auto 0;padding:1.4rem 20px 2.6rem;border-top:3px solid var(--ink);display:flex;justify-content:space-between;flex-wrap:wrap;gap:.4rem 2rem;font-size:.86rem;color:var(--soft)}
-.foot p{margin:0}.links{display:flex;gap:1.3rem}
+.foot p{margin:0}.links{display:flex;flex-wrap:wrap;gap:1.3rem}
 @media(max-width:860px){.lead,.duo{grid-template-columns:1fr;gap:1rem}.duo{gap:0}}
 @media(max-width:700px){body{font-size:19px}nav{gap:1.2rem}.story>header{padding-top:1.6rem}.hero{padding:0}.hero figcaption{padding-left:20px;padding-right:20px}}
 @media(prefers-reduced-motion:reduce){.on .flow{animation:none}}

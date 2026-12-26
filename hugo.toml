@@ -14,11 +14,11 @@ capitalizeListTitles = false
   description = "Stories about soil, water and the instruments that measure them, told in plain language."
   founder = "Sathyanarayan Rao"
   founder_url = "https://www.drsrao.com/"
-  founder_linkedin = "https://www.linkedin.com/in/sathyanarayanrao1/"
   city = "Bengaluru"
 
-  # Paste the SOILMETRY LinkedIn page address here. The link appears by itself.
-  linkedin = ""
+  # Shown in the footer and under every story.
+  linkedin = "https://www.linkedin.com/groups/40992454/"
+  youtube = "https://www.youtube.com/@Soilmetry"
 
   # Google AdSense. Paste "ca-pub-..." here to switch ads on. Empty means off.
   # Read "Turning on AdSense" in README.md first.

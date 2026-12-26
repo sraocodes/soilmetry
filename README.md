@@ -34,7 +34,7 @@ They live in `layouts/_shortcodes/`, and the animation code is `assets/js/figure
 
 ## Settings
 
-`hugo.toml` has the SOILMETRY LinkedIn address and the AdSense ID. Both are empty for now.
+`hugo.toml` has the SOILMETRY LinkedIn group, the YouTube channel and the AdSense ID (empty for now).
 
 ### Using your own domain
 

@@ -9,7 +9,7 @@
 {{ if .Params.cover }}<figure class="hero">{{ partial "cover.html" (dict "page" . "sizes" "(max-width:1100px) 100vw, 1060px" "eager" true) }}{{ with .Params.cover_caption }}<figcaption>{{ . }}</figcaption>{{ end }}</figure>{{ end }}
 <div class="body">
 {{ .Content }}
-<footer class="signoff">{{ partialCached "emblem.html" (dict "px" 72 "alt" "") "sign" }}<p><b>{{ .Params.author | default site.Params.founder }}</b><br>{{ with .Params.author }}{{ else }}Founder, SOILMETRY<br><a href="{{ site.Params.founder_url }}">drsrao.com</a> · <a href="{{ site.Params.founder_linkedin }}">LinkedIn</a>{{ end }}</p></footer>
+<footer class="signoff">{{ partialCached "emblem.html" (dict "px" 72 "alt" "") "sign" }}<p><b>{{ .Params.author | default site.Params.founder }}</b><br>{{ with .Params.author }}{{ else }}Founder, SOILMETRY<br><a href="{{ site.Params.founder_url }}">drsrao.com</a>{{ end }}{{ with site.Params.linkedin }}<br>Talk about this story in our <a href="{{ . }}">LinkedIn group</a>{{ end }}{{ with site.Params.youtube }}, or find us on <a href="{{ . }}">YouTube</a>{{ end }}</p></footer>
 {{ with .Params.linkedin_post }}<p class="talk"><a href="{{ . }}">Join the discussion of this story on LinkedIn</a></p>{{ end }}
 {{ with .GetTerms "tags" }}<p class="tags">{{ range . }}<a href="{{ .RelPermalink }}">{{ .Title }}</a>{{ end }}</p>{{ end }}
 </div>
