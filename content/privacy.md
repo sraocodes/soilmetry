@@ -5,7 +5,7 @@ description: "What information SOILMETRY and its advertising partners collect, a
 
 Last updated: 26 December 2026
 
-SOILMETRY (soilmetry.com) is run by Sathyanarayan Rao in Bengaluru, India. This page explains what information is collected when you read the site, and what you can do about it.
+SOILMETRY (soilmetry.com) is run by Sathyanarayan Rao. This page explains what information is collected when you read the site, and what you can do about it.
 
 ## What we collect
 

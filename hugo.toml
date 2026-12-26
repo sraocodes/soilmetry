@@ -14,7 +14,6 @@ capitalizeListTitles = false
   description = "Stories about soil, water and the instruments that measure them, told in plain language."
   founder = "Sathyanarayan Rao"
   founder_url = "https://www.drsrao.com/"
-  city = "Bengaluru"
   email = "soilmetry@gmail.com"
 
   # Shown in the footer and under every story.
