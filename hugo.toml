@@ -22,7 +22,7 @@ capitalizeListTitles = false
 
   # Google AdSense. Paste "ca-pub-..." here to switch ads on. Empty means off.
   # Read "Turning on AdSense" in README.md first.
-  adsense_client = ""
+  adsense_client = "ca-pub-3958596344589303"
 
 [permalinks]
   [permalinks.page]
