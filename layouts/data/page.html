@@ -1,7 +1,7 @@
 {{ define "main" }}
 <article class="page body"><p class="kicker">Data</p><h1>{{ .Title }}</h1>
-<p class="byline">{{ .Params.source }}<br>{{ with .Params.format }}{{ . }}<br>{{ end }}{{ with .Params.licence }}Licence: {{ . }}<br>{{ end }}Added {{ .Date.Format "2 January 2006" }}</p>
+<p class="byline">{{ .Params.source }}<br>{{ with .Params.format }}{{ . }}<br>{{ end }}{{ with .Params.licence }}Access: {{ . }}<br>{{ end }}Added {{ .Date.Format "2 January 2006" }}</p>
 {{ .Content }}
-{{ with .Params.link }}<p><a class="btn" href="{{ . }}" rel="noopener">Go to the data</a></p>{{ end }}
+{{ with .Params.link }}<p><a class="btn" href="{{ . }}" rel="noopener">{{ $.Params.button | default "Go to the data" }}</a></p>{{ end }}
 </article>
 {{ end }}
