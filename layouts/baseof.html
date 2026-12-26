@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="{{ site.Language.LanguageCode }}">
+<head>
+{{ partial "head.html" . }}
+</head>
+<body>
+<a class="skip" href="#main">Skip to the story</a>
+{{ partial "masthead.html" . }}
+<main id="main">
+{{ block "main" . }}{{ end }}
+</main>
+{{ partialCached "footer.html" . }}
+{{ if .Store.Get "figures" }}{{ with resources.Get "js/figures.js" | minify | fingerprint }}<script src="{{ .RelPermalink }}" integrity="{{ .Data.Integrity }}" defer></script>{{ end }}{{ end }}
+</body>
+</html>

@@ -1,0 +1,3 @@
+{{- /* Worked out once per build, so it stays fast with thousands of stories. */ -}}
+{{- $r := slice -}}{{- with site.GetPage "/stories" -}}{{- $r = first 13 .RegularPages -}}{{- end -}}
+{{- return $r -}}

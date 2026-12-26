@@ -1,0 +1,8 @@
+{{- /* Looks beside the story first, then in assets/covers/. */ -}}
+{{- $r := false -}}
+{{- with .name -}}
+  {{- $r = $.page.Resources.Get . -}}
+  {{- if not $r -}}{{- $r = resources.Get (printf "covers/%s" .) -}}{{- end -}}
+  {{- if not $r -}}{{- errorf "Picture %q was not found beside %s or in assets/covers/" . $.page.Path -}}{{- end -}}
+{{- end -}}
+{{- return $r -}}

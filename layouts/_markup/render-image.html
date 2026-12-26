@@ -1,0 +1,11 @@
+{{- /* ![what it shows](photo.jpg "Caption and credit") */ -}}
+{{- $src := .Destination -}}{{- $r := .Page.Resources.Get $src -}}
+<figure>
+{{- if and $r (ne $r.MediaType.SubType "svg") -}}
+{{- $set := slice -}}{{- range slice 480 800 1300 -}}{{- if le . $r.Width -}}{{- $set = $set | append (printf "%s %dw" ($r.Resize (printf "%dx webp" .)).RelPermalink .) -}}{{- end -}}{{- end -}}
+<img src="{{ ($r.Resize (printf "%dx webp" (math.Min 1300 $r.Width | int))).RelPermalink }}"{{ with $set }} srcset="{{ delimit . ", " }}" sizes="(max-width:700px) 100vw, 660px"{{ end }} width="{{ $r.Width }}" height="{{ $r.Height }}" alt="{{ .Text }}" loading="lazy" decoding="async">
+{{- else -}}
+<img src="{{ with $r }}{{ .RelPermalink }}{{ else }}{{ cond (hasPrefix $src "http") $src (strings.TrimPrefix "/" $src | relURL) }}{{ end }}" alt="{{ .Text }}" loading="lazy" decoding="async">
+{{- end -}}
+{{ with .Title }}<figcaption>{{ . | $.Page.RenderString }}</figcaption>{{ end }}
+</figure>

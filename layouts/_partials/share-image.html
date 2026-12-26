@@ -1,0 +1,7 @@
+{{- $out := "images/share.png" | absURL -}}
+{{- with (.Params.share | default .Params.cover) -}}
+  {{- with partial "find-image.html" (dict "page" $ "name" .) -}}
+    {{- if ne .MediaType.SubType "svg" -}}{{- $out = (.Fill "1200x630 jpg q85").Permalink -}}{{- end -}}
+  {{- end -}}
+{{- end -}}
+{{- return $out -}}

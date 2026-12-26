@@ -1,0 +1,28 @@
+{{ define "main" }}
+{{ $latest := partialCached "latest.html" . "latest" }}
+<div class="wrap">
+{{ with index $latest 0 }}
+<a class="lead" href="{{ .RelPermalink }}">
+  <div class="pic">{{ partial "cover.html" (dict "page" . "sizes" "(max-width:860px) 100vw, 740px" "eager" true) }}</div>
+  <div>
+    {{ with .Params.kicker }}<p class="kicker">{{ . }}</p>{{ end }}
+    <h2>{{ .Title }}</h2>
+    <p>{{ .Description }}</p>
+    <time datetime="{{ .Date.Format "2006-01-02T15:04:05-07:00" }}">{{ .Date.Format "2 January 2006" }} · {{ .ReadingTime }} min read</time>
+  </div>
+</a>
+{{ end }}
+{{ with after 1 $latest }}
+<section><h2 class="rule">More stories</h2>
+<div class="grid">{{ range . }}{{ partial "card.html" . }}{{ end }}</div>
+<p class="all"><a href="{{ "stories/" | relURL }}">All stories</a></p></section>
+{{ end }}
+<div class="duo">
+  <section><h2 class="rule">What this is</h2>{{ .Content }}<p><a href="{{ "about/" | relURL }}">About SOILMETRY</a></p></section>
+  <section><h2 class="rule">Jobs in soil and water</h2>
+  {{ $jobs := slice }}{{ with site.GetPage "/jobs" }}{{ $jobs = first 5 .RegularPages }}{{ end }}
+  {{ range $jobs }}{{ partial "job-row.html" . }}{{ else }}<p>Nothing listed yet. When a good post opens in soil, water or agriculture, it will be here with its deadline.</p>{{ end }}
+  </section>
+</div>
+</div>
+{{ end }}

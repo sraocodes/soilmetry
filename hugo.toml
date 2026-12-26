@@ -1,0 +1,54 @@
+baseURL = "https://sraocodes.github.io/soilmetry/"
+languageCode = "en-in"
+title = "SOILMETRY"
+timeZone = "Asia/Kolkata"
+enableRobotsTXT = true
+enableGitInfo = false
+summaryLength = 30
+capitalizeListTitles = false
+
+[pagination]
+  pagerSize = 24
+
+[params]
+  description = "Stories about soil, water and the instruments that measure them, told in plain language."
+  founder = "Sathyanarayan Rao"
+  founder_url = "https://www.drsrao.com/"
+  founder_linkedin = "https://www.linkedin.com/in/sathyanarayanrao1/"
+  city = "Bengaluru"
+
+  # Paste the SOILMETRY LinkedIn page address here. The link appears by itself.
+  linkedin = ""
+
+  # Google AdSense. Paste "ca-pub-..." here to switch ads on. Empty means off.
+  # Read "Turning on AdSense" in README.md first.
+  adsense_client = ""
+
+[permalinks]
+  [permalinks.page]
+    stories = "/stories/:slugorcontentbasename/"
+    jobs = "/jobs/:slugorcontentbasename/"
+
+[taxonomies]
+  tag = "tags"
+
+[outputs]
+  home = ["html", "rss"]
+  section = ["html", "rss"]
+  taxonomy = ["html"]
+  term = ["html", "rss"]
+
+[services.rss]
+  limit = 20
+
+[markup.goldmark.renderer]
+  unsafe = true
+
+[markup.goldmark.parser]
+  wrapStandAloneImageWithinParagraph = false
+
+[imaging]
+  quality = 78
+
+[caches.images]
+  dir = ":cacheDir/images"

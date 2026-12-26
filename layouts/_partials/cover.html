@@ -1,0 +1,12 @@
+{{- /* dict page, sizes, eager */ -}}
+{{- $p := .page -}}{{- $eager := .eager -}}{{- $sizes := .sizes -}}
+{{- $load := cond (eq $eager true) "fetchpriority=high" "loading=lazy" -}}
+{{- with partial "find-image.html" (dict "page" $p "name" $p.Params.cover) -}}
+  {{- if eq .MediaType.SubType "svg" -}}
+<img src="{{ .RelPermalink }}" alt="{{ $p.Params.cover_alt }}" width="1600" height="900" {{ $load | safeHTMLAttr }} decoding="async">
+  {{- else -}}
+  {{- $img := . -}}{{- $set := slice -}}
+  {{- range slice 480 800 1200 1600 -}}{{- if le . $img.Width -}}{{- $set = $set | append (printf "%s %dw" ($img.Resize (printf "%dx webp" .)).RelPermalink .) -}}{{- end -}}{{- end -}}
+<img src="{{ ($img.Resize (printf "%dx webp" (math.Min 1200 $img.Width | int))).RelPermalink }}"{{ with $set }} srcset="{{ delimit . ", " }}" sizes="{{ $sizes }}"{{ end }} alt="{{ $p.Params.cover_alt }}" width="{{ .Width }}" height="{{ .Height }}" {{ $load | safeHTMLAttr }} decoding="async">
+  {{- end -}}
+{{- end -}}

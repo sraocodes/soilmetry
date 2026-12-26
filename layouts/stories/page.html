@@ -1,0 +1,21 @@
+{{ define "main" }}
+<article class="story">
+<header>
+  {{ with .Params.kicker }}<p class="kicker">{{ . }}</p>{{ end }}
+  <h1>{{ .Title }}</h1>
+  <p class="deck">{{ .Description }}</p>
+  <p class="byline">By <a href="{{ site.Params.founder_url }}">{{ .Params.author | default site.Params.founder }}</a><br><time datetime="{{ .Date.Format "2006-01-02T15:04:05-07:00" }}">{{ .Date.Format "2 January 2006, 3:04 pm" }} IST</time> · {{ .ReadingTime }} min read</p>
+</header>
+{{ if .Params.cover }}<figure class="hero">{{ partial "cover.html" (dict "page" . "sizes" "(max-width:1100px) 100vw, 1060px" "eager" true) }}{{ with .Params.cover_caption }}<figcaption>{{ . }}</figcaption>{{ end }}</figure>{{ end }}
+<div class="body">
+{{ .Content }}
+<footer class="signoff">{{ partialCached "emblem.html" (dict "px" 72 "alt" "") "sign" }}<p><b>{{ .Params.author | default site.Params.founder }}</b><br>{{ with .Params.author }}{{ else }}Founder, SOILMETRY<br><a href="{{ site.Params.founder_url }}">drsrao.com</a> · <a href="{{ site.Params.founder_linkedin }}">LinkedIn</a>{{ end }}</p></footer>
+{{ with .Params.linkedin_post }}<p class="talk"><a href="{{ . }}">Join the discussion of this story on LinkedIn</a></p>{{ end }}
+{{ with .GetTerms "tags" }}<p class="tags">{{ range . }}<a href="{{ .RelPermalink }}">{{ .Title }}</a>{{ end }}</p>{{ end }}
+</div>
+</article>
+{{ $here := .RelPermalink }}
+{{ with first 3 (where (partialCached "latest.html" . "latest") "RelPermalink" "ne" $here) }}
+<div class="wrap"><section><h2 class="rule">Read next</h2><div class="grid">{{ range . }}{{ partial "card.html" . }}{{ end }}</div></section></div>
+{{ end }}
+{{ end }}

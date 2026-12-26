@@ -1,0 +1,4 @@
+{{- $px := .px -}}{{- with resources.Get "images/emblem.png" -}}
+{{- $two := math.Min (mul $px 2) .Width | int -}}
+<img class="emblem" src="{{ (.Resize (printf "%dx webp q88" $two)).RelPermalink }}" width="{{ $px }}" height="{{ $px }}" alt="{{ $.alt }}">
+{{- end -}}

@@ -1,0 +1,49 @@
+# SOILMETRY
+
+Stories about soil, water and the instruments that measure them.
+Built with [Hugo](https://gohugo.io). You write a Markdown file, push it, and the site updates itself.
+
+## Add a story
+
+    hugo new stories/2027/my-new-story/index.md
+
+This makes a folder with a ready-made file in it. Then:
+
+1. Write the story in `index.md`.
+2. Drop pictures into the same folder. Any normal JPG or PNG is fine. They are shrunk automatically.
+   In the text: `![What it shows](photo.jpg "Caption and credit")`. For the big top picture: `cover: "photo.jpg"`.
+3. Look at it with `hugo server -D`, at http://localhost:1313/soilmetry/
+4. When you are happy, change `draft: true` to `draft: false`.
+5. Publish: `git add . && git commit -m "New story" && git push`
+
+The front page, list, topics and RSS feed update themselves. The year folder only keeps files tidy; it is not part of the web address.
+A story with a date in the future stays hidden until the site is built after that date.
+
+## Add a job
+
+    hugo new jobs/organisation-job-title.md
+
+Fill it in, set `draft: false`, push.
+
+## Moving pictures you can reuse in any story
+
+    {{</* fig-gamma */>}}  {{</* fig-neutron */>}}  {{</* fig-who-sees-what */>}}
+    {{</* fig-rover */>}}  {{</* fig-one-in-8500 */>}}  {{</* fig-zaragoza */>}}
+
+They live in `layouts/_shortcodes/`, and the animation code is `assets/js/figures.js`. It is only loaded on pages that use it.
+
+## Settings
+
+`hugo.toml` has the SOILMETRY LinkedIn address and the AdSense ID. Both are empty for now.
+
+### Using your own domain
+
+Settings > Pages > Custom domain, then re-run the workflow. Links adjust themselves. Update `baseURL` in `hugo.toml` to match.
+
+### Turning on AdSense
+
+Do this after moving to your own domain. Add a privacy page, put the `ads.txt` file Google gives you in `static/`, then paste your ID into `adsense_client`.
+
+## Fonts
+
+Newsreader (The Newsreader Project Authors) and Inter (The Inter Project Authors), both under the [SIL Open Font License 1.1](https://openfontlicense.org).

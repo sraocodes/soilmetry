@@ -1,0 +1,5 @@
+{{ define "main" }}
+<div class="wrap"><header class="listhead"><h1>Topics</h1><p>Pick a subject to see every story on it.</p></header>
+<ul class="topics">{{ range .Data.Terms.ByCount }}<li><a href="{{ .Page.RelPermalink }}">{{ .Page.Title }}</a> <span>{{ .Count }}</span></li>{{ end }}</ul>
+</div>
+{{ end }}

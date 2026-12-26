@@ -1,0 +1,7 @@
+{{ define "main" }}
+<div class="wrap"><header class="listhead"><p class="kicker">Topic</p><h1>{{ .Title }}</h1></header>
+{{ $pg := .Paginate .RegularPages }}
+<div class="grid">{{ range $pg.Pages }}{{ partial "card.html" . }}{{ end }}</div>
+{{ partial "pager.html" $pg }}
+</div>
+{{ end }}

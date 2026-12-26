@@ -1,0 +1,9 @@
+<header class="masthead{{ if .IsHome }} big{{ end }}">
+  <a class="brand" href="{{ "" | relURL }}" aria-label="SOILMETRY home">{{ partialCached "emblem.html" (dict "px" (cond .IsHome 92 44) "alt" "") .IsHome }}<span><b>SOIL</b>METRY</span></a>
+  <nav aria-label="Main">
+    {{- $sec := .Section -}}
+    {{- range slice (slice "stories" "Stories") (slice "tags" "Topics") (slice "jobs" "Jobs") (slice "about" "About") }}
+    <a href="{{ printf "%s/" (index . 0) | relURL }}"{{ if eq $sec (index . 0) }} aria-current="true"{{ end }}>{{ index . 1 }}</a>
+    {{- end }}
+  </nav>
+</header>

@@ -1,0 +1,8 @@
+{{ define "main" }}
+<div class="wrap"><header class="listhead"><h1>{{ .Title }}</h1>{{ .Content }}</header>
+{{ $pg := .Paginate .RegularPages }}
+{{ if eq .Section "jobs" }}<div class="rows">{{ range $pg.Pages }}{{ partial "job-row.html" . }}{{ else }}<p class="none">No jobs are listed at the moment.</p>{{ end }}</div>
+{{ else }}<div class="grid">{{ range $pg.Pages }}{{ partial "card.html" . }}{{ end }}</div>{{ end }}
+{{ partial "pager.html" $pg }}
+</div>
+{{ end }}
