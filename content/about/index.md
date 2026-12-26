@@ -1,9 +1,9 @@
 ---
 title: "About SOILMETRY"
-description: "SOILMETRY is a place, started in Bengaluru, to share and work together on anything about soil."
+description: "SOILMETRY is a place to share and work together on anything about soil."
 ---
 
-SOILMETRY is a place, started in Bengaluru, to share and work together on anything about soil.
+SOILMETRY is a place to share and work together on anything about soil.
 
 Good soil research comes out every week, and most of it is read only by other researchers. Here we take one piece of work at a time and tell it as a story: what was done, how it works, what was found and what is still unknown. You don't need a science degree to follow it. If you have one, the original paper is always linked.
 
