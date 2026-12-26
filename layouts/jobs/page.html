@@ -1,7 +1,0 @@
-{{ define "main" }}
-<article class="page body"><p class="kicker">Job</p><h1>{{ .Title }}</h1>
-<p class="byline">{{ .Params.organisation }}{{ with .Params.location }}, {{ . }}{{ end }}<br>Posted {{ .Date.Format "2 January 2006" }}{{ with .Params.deadline }}. Apply by <b>{{ (time.AsTime .).Format "2 January 2006" }}</b>{{ end }}</p>
-{{ .Content }}
-{{ with .Params.apply }}<p><a class="btn" href="{{ . }}" rel="noopener">See the original advert</a></p>{{ end }}
-</article>
-{{ end }}

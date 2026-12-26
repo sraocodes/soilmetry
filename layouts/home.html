@@ -18,10 +18,11 @@
 <p class="all"><a href="{{ "stories/" | relURL }}">All stories</a></p></section>
 {{ end }}
 <div class="duo">
-  <section><h2 class="rule">What this is</h2>{{ .Content }}<p><a href="{{ "about/" | relURL }}">About SOILMETRY</a></p></section>
-  <section><h2 class="rule">Jobs in soil and water</h2>
-  {{ $jobs := slice }}{{ with site.GetPage "/jobs" }}{{ $jobs = first 5 .RegularPages }}{{ end }}
-  {{ range $jobs }}{{ partial "job-row.html" . }}{{ else }}<p>Nothing listed yet. When a good post opens in soil, water or agriculture, it will be here with its deadline.</p>{{ end }}
+  <section><h2 class="rule">What this is</h2>{{ .Content }}<p><a href="{{ "about/" | relURL }}">About SOILMETRY</a></p>
+  <p>Would you like to publish your own blog here? Email it to <a href="mailto:{{ site.Params.email }}">{{ site.Params.email }}</a>.</p></section>
+  <section><h2 class="rule">Data</h2>
+  {{ with site.GetPage "/data" }}{{ range first 5 .RegularPages }}{{ partial "data-row.html" . }}{{ end }}{{ end }}
+  <p class="all"><a href="{{ "data/" | relURL }}">All data</a></p>
   </section>
 </div>
 </div>

@@ -1,5 +1,0 @@
-<a class="row" href="{{ .RelPermalink }}">
-  <h3>{{ .Title }}</h3>
-  <p>{{ .Params.organisation }}{{ with .Params.location }}, {{ . }}{{ end }}</p>
-  <time datetime="{{ .Date.Format "2006-01-02" }}">Posted {{ .Date.Format "2 January 2006" }}{{ with .Params.deadline }}. Apply by {{ (time.AsTime .).Format "2 January 2006" }}{{ end }}</time>
-</a>

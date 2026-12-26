@@ -9,7 +9,7 @@ SOILMETRY (soilmetry.com) is run by Sathyanarayan Rao in Bengaluru, India. This 
 
 ## What we collect
 
-You can read everything here without an account, and we do not ask for your name or email. If you write to us, we use your address and message only to reply to you.
+You can read everything here without an account, and we do not ask for your name or email. If you write to us, we use your address and message only to reply to you. If you send us a blog and we publish it, your name and the contact details you ask us to show will appear with it.
 
 ## Hosting
 
@@ -33,7 +33,7 @@ Google explains this in [How Google uses information from sites or apps that use
 
 ## Links to other sites
 
-Stories and job listings link to other websites, including LinkedIn and YouTube. Those sites have their own privacy policies.
+Stories and data listings link to other websites, including LinkedIn and YouTube. Those sites have their own privacy policies.
 
 ## Changes
 

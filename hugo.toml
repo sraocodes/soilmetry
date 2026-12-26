@@ -15,6 +15,7 @@ capitalizeListTitles = false
   founder = "Sathyanarayan Rao"
   founder_url = "https://www.drsrao.com/"
   city = "Bengaluru"
+  email = "soilmetry@gmail.com"
 
   # Shown in the footer and under every story.
   linkedin = "https://www.linkedin.com/groups/40992454/"
@@ -27,7 +28,7 @@ capitalizeListTitles = false
 [permalinks]
   [permalinks.page]
     stories = "/stories/:slugorcontentbasename/"
-    jobs = "/jobs/:slugorcontentbasename/"
+    data = "/data/:slugorcontentbasename/"
 
 [taxonomies]
   tag = "tags"

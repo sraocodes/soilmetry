@@ -19,11 +19,15 @@ This makes a folder with a ready-made file in it. Then:
 The front page, list, topics and RSS feed update themselves. The year folder only keeps files tidy; it is not part of the web address.
 A story with a date in the future stays hidden until the site is built after that date.
 
-## Add a job
+## Add a dataset
 
-    hugo new jobs/organisation-job-title.md
+    hugo new data/short-name-of-dataset.md
 
-Fill it in, set `draft: false`, push.
+Fill it in, set `draft: false`, push. It appears under Data and on the front page.
+
+## Post a blog sent by someone else
+
+Blogs arrive at soilmetry@gmail.com. Add it like any other story, with `author: "Their name"` at the top, and put the contact details they agreed to show at the end.
 
 ## Moving pictures you can reuse in any story
 
