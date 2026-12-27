@@ -7,6 +7,7 @@ licence: "Free for any purpose, with acknowledgement"
 format: "Daily NetCDF files"
 link: "https://climate.esa.int/en/projects/soil-moisture/data/"
 date: 2026-12-27T00:00:00+05:30
+stories: ["from-the-surface-to-the-roots"]
 draft: false
 ---
 

@@ -6,7 +6,7 @@ source: "Copernicus Climate Change Service, ECMWF"
 licence: "CC BY"
 format: "GRIB and NetCDF files"
 link: "https://cds.climate.copernicus.eu/datasets/reanalysis-era5-land"
-stories: ["flash-drought-and-heat"]
+stories: ["flash-drought-and-heat", "asking-a-computer-why", "from-the-surface-to-the-roots"]
 date: 2026-12-27T07:30:00+05:30
 draft: false
 ---

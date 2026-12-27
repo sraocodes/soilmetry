@@ -6,6 +6,7 @@ source: "Hosted by the International Centre for Water Resources and Global Chang
 licence: "Free registration, scientific use only"
 link: "https://ismn.earth/en/"
 date: 2026-12-27T00:00:00+05:30
+stories: ["mending-holes-in-satellite-maps"]
 draft: false
 ---
 
