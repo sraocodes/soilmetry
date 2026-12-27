@@ -4,6 +4,11 @@ on:
   push:
     branches: [main]
   workflow_dispatch:
+  # Stories with a future date appear on their day. The site is rebuilt every
+  # morning at 6:05 IST, and again at 9:05 in case GitHub skipped the first run.
+  schedule:
+    - cron: '35 0 * * *'
+    - cron: '35 3 * * *'
 
 permissions:
   contents: read
