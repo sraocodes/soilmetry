@@ -7,6 +7,7 @@ licence: "Licence not stated in the record we checked"
 format: "CSV files"
 link: "https://doi.org/10.3334/ORNLDAAC/1827"
 date: 2026-12-27T07:30:00+05:30
+stories: ["soil-breathes-in-the-rainy-season"]
 draft: false
 ---
 

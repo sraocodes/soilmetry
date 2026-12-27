@@ -6,6 +6,7 @@ source: "Gupta and colleagues, on Zenodo"
 licence: "CC BY 4.0"
 link: "https://doi.org/10.5281/zenodo.6640246"
 date: 2026-12-27T07:30:00+05:30
+stories: ["spinning-soil-in-a-centrifuge"]
 draft: false
 ---
 

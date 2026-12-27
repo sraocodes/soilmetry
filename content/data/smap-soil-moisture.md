@@ -6,7 +6,7 @@ source: "NASA, distributed by the National Snow and Ice Data Center"
 licence: "Free, with a NASA Earthdata account"
 format: "HDF5 files"
 link: "https://nsidc.org/data/spl3smp/versions/9"
-stories: ["flood-satellite-and-model-disagree","satellites-and-forest-soil","measuring-irrigation-from-space"]
+stories: ["flood-satellite-and-model-disagree","satellites-and-forest-soil","measuring-irrigation-from-space", "satellites-and-the-root-zone"]
 date: 2026-12-27T07:30:00+05:30
 draft: false
 ---

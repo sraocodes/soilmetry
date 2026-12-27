@@ -3,6 +3,13 @@
 <p class="byline">{{ .Params.source }}<br>{{ with .Params.format }}{{ . }}<br>{{ end }}{{ with .Params.licence }}Access: {{ . }}<br>{{ end }}Added {{ .Date.Format "2 January 2006" }}</p>
 {{ .Content }}
 {{ with .Params.link }}<p><a class="btn" href="{{ . }}" rel="noopener">{{ $.Params.button | default "Go to the data" }}</a></p>{{ end }}
-{{ with .Params.stories }}<h2>{{ if gt (len .) 1 }}Related stories{{ else }}Related story{{ end }}</h2><ul>{{ range . }}{{ with site.GetPage (printf "/stories/2026/%s" .) }}<li><a href="{{ .RelPermalink }}">{{ .Title }}</a></li>{{ else }}{{ errorf "Data entry names a story that does not exist: %s" . }}{{ end }}{{ end }}</ul>{{ end }}
+{{- /* A story dated in the future is not on the site yet, so it is left out until its day. A name with no folder at all is a mistake. */ -}}
+{{ $live := slice }}{{ range $slug := .Params.stories }}
+  {{ $found := false }}
+  {{ range site.RegularPages }}{{ if and (eq .Section "stories") .File }}{{ if eq (path.Base .File.Dir) $slug }}{{ $live = $live | append . }}{{ $found = true }}{{ end }}{{ end }}{{ end }}
+  {{ if not $found }}{{ range os.ReadDir "content/stories" }}{{ if .IsDir }}{{ if os.FileExists (printf "content/stories/%s/%s/index.md" .Name $slug) }}{{ $found = true }}{{ end }}{{ end }}{{ end }}{{ end }}
+  {{ if not $found }}{{ errorf "Data entry names a story that does not exist: %s" $slug }}{{ end }}
+{{ end }}
+{{ with $live }}<h2>{{ if gt (len .) 1 }}Related stories{{ else }}Related story{{ end }}</h2><ul>{{ range . }}<li><a href="{{ .RelPermalink }}">{{ .Title }}</a></li>{{ end }}</ul>{{ end }}
 </article>
 {{ end }}
