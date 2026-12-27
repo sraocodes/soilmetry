@@ -23,7 +23,7 @@ A story with a date in the future stays hidden until the site is built after tha
 
     hugo new data/short-name-of-dataset.md
 
-Fill it in, set `draft: false`, push. It appears under Data and on the front page.
+Fill it in, choose one `group` from the list in `content/data/_index.md`, set `draft: false`, push. It appears under Data and on the front page. List story folder names under `stories` and the entry and those stories link to each other.
 
 ## Post a blog sent by someone else
 

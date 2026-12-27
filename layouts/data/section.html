@@ -1,0 +1,8 @@
+{{ define "main" }}
+<div class="wrap"><header class="listhead"><h1>{{ .Title }}</h1>{{ .Content }}</header>
+{{ $all := .RegularPages }}{{ $groups := .Params.groups }}
+{{ range $all }}{{ if not (in $groups .Params.group) }}{{ errorf "Data entry %s needs a group from content/data/_index.md, but has %q" .File.Path .Params.group }}{{ end }}{{ end }}
+<nav class="subnav" aria-label="Kinds of data">{{ range $groups }}{{ $n := len (where $all "Params.group" .) }}{{ if $n }}<a href="#{{ . | anchorize }}">{{ . }} <span>{{ $n }}</span></a>{{ end }}{{ end }}</nav>
+{{ range $g := $groups }}{{ with where $all "Params.group" $g }}<section class="month" id="{{ $g | anchorize }}"><h2>{{ $g }}</h2><div class="rows">{{ range .ByTitle }}{{ partial "data-row.html" . }}{{ end }}</div></section>{{ end }}{{ end }}
+</div>
+{{ end }}

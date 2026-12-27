@@ -1,6 +1,7 @@
 ---
 title: "International Soil Moisture Network"
 description: "Soil moisture measured at ground stations around the world, brought together in one database."
+group: "Measuring stations"
 source: "Hosted by the International Centre for Water Resources and Global Change and the Federal Institute of Hydrology, Germany"
 licence: "Free registration, scientific use only"
 link: "https://ismn.earth/en/"

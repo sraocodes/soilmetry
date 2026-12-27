@@ -1,8 +1,9 @@
 ---
 title: "Data"
-description: "Open data from soil experiments and measurements, collected in one place for soil researchers."
+description: "Open soil data from fields, laboratories, satellites and models, collected in one place."
 aliases: ["/jobs/"]
+groups: ["India","Measuring stations","Satellites and models","Soil properties","Data behind our stories"]
 ---
-Open data from soil experiments and measurements, gathered here from time to time so that soil researchers can find it in one place. We look for data from reliable, reputed sources. Every entry links to the original database, so please check its licence and cite its authors when you use it.
+Open data about soil, gathered here so that researchers and students can find it in one place. Every entry says what was measured, who made it and how it may be used, and links to the original database. We do not host or copy the data.
 
-If you know of a dataset that belongs here, write to [soilmetry@gmail.com](mailto:soilmetry@gmail.com).
+Please check the licence and cite the authors when you use a dataset. If you know of one that belongs here, write to [soilmetry@gmail.com](mailto:soilmetry@gmail.com).

@@ -3,5 +3,6 @@
 <p class="byline">{{ .Params.source }}<br>{{ with .Params.format }}{{ . }}<br>{{ end }}{{ with .Params.licence }}Access: {{ . }}<br>{{ end }}Added {{ .Date.Format "2 January 2006" }}</p>
 {{ .Content }}
 {{ with .Params.link }}<p><a class="btn" href="{{ . }}" rel="noopener">{{ $.Params.button | default "Go to the data" }}</a></p>{{ end }}
+{{ with .Params.stories }}<h2>{{ if gt (len .) 1 }}Related stories{{ else }}Related story{{ end }}</h2><ul>{{ range . }}{{ with site.GetPage (printf "/stories/2026/%s" .) }}<li><a href="{{ .RelPermalink }}">{{ .Title }}</a></li>{{ else }}{{ errorf "Data entry names a story that does not exist: %s" . }}{{ end }}{{ end }}</ul>{{ end }}
 </article>
 {{ end }}

@@ -1,6 +1,7 @@
 ---
 title: "SoilGrids"
 description: "Global maps of soil properties such as clay, sand, pH and organic carbon, at 250-metre resolution."
+group: "Soil properties"
 source: "ISRIC, World Soil Information"
 licence: "CC BY 4.0"
 link: "https://soilgrids.org/"

@@ -10,6 +10,7 @@
 <div class="body">
 {{ .Content }}
 <footer class="signoff">{{ partialCached "emblem.html" (dict "px" 72 "alt" "") "sign" }}<p><b>{{ .Params.author | default site.Params.founder }}</b><br>{{ with .Params.author }}{{ else }}Founder, SOILMETRY<br><a href="{{ site.Params.founder_url }}">drsrao.com</a>{{ end }}{{ with site.Params.linkedin }}<br>Talk about this story in our <a href="{{ . }}">LinkedIn group</a>{{ end }}{{ with site.Params.youtube }}, or find us on <a href="{{ . }}">YouTube</a>{{ end }}</p></footer>
+{{ $slug := path.Base .File.Dir }}{{ with where (where site.RegularPages "Section" "data") "Params.stories" "intersect" (slice $slug) }}<p class="talk">Open data on this subject: {{ range $i, $d := . }}{{ if $i }}; {{ end }}<a href="{{ $d.RelPermalink }}">{{ $d.Title }}</a>{{ end }}</p>{{ end }}
 {{ with .Params.linkedin_post }}<p class="talk"><a href="{{ . }}">Join the discussion of this story on LinkedIn</a></p>{{ end }}
 {{ with .GetTerms "tags" }}<p class="tags">{{ range . }}<a href="{{ .RelPermalink }}">{{ .Title }}</a>{{ end }}</p>{{ end }}
 </div>
