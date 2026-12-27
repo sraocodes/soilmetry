@@ -3,6 +3,7 @@
 {{- $load := cond (eq $eager true) "fetchpriority=high" "loading=lazy" -}}
 {{- with partial "find-image.html" (dict "page" $p "name" $p.Params.cover) -}}
   {{- if eq .MediaType.SubType "svg" -}}
+  {{- if gt (len .Content) 500000 }}{{ warnf "%s is over 500 KB. Simplify the drawing so that pages stay quick to open." .Name }}{{ end -}}
 <img src="{{ .RelPermalink }}" alt="{{ $p.Params.cover_alt }}" width="1600" height="900" {{ $load | safeHTMLAttr }} decoding="async">
   {{- else -}}
   {{- $img := . -}}{{- $set := slice -}}
